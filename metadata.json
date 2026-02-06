@@ -1,0 +1,5 @@
+{
+  "name": "Hello Kitty OS Architect",
+  "description": "An interactive environment to design, configure, and generate installation scripts for a custom Hello Kitty themed Linux distribution.",
+  "requestFramePermissions": []
+}
